@@ -8,4 +8,7 @@ Welcome to the qualichain-jobcrawler wiki!
 + Load Data to PostgreSQL
   - [Load curriculum data using docker-compose](https://github.com/epu-ntua/qualichain-jobcrawler/wiki/Load-curriculum-info-into-PostgreSQL-using-docker-compose)
 
++ Selenium
+  - [Install Selenium and webdrivers using Docker](https://github.com/epu-ntua/qualichain-jobcrawler/wiki/Install-Selenium-and-Firefox-webdriver-using-docker-&-docker-compose)
+
 
