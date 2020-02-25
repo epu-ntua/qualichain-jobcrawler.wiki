@@ -16,4 +16,8 @@ Welcome to the qualichain-jobcrawler wiki!
   - [Handling Javascript with Scrapy and Splash](https://blog.scrapinghub.com/2015/03/02/handling-javascript-in-scrapy-with-splash)
   - [Run selenium tests in Docker](https://www.blazemeter.com/blog/how-to-run-selenium-tests-in-docker/)
 
++ SQLAlchemy
+ - [Object Relational Tutorial](https://docs.sqlalchemy.org/en/13/orm/tutorial.html)
+ - [SQLAlchemy examples](https://www.fullstackpython.com/sqlalchemy-model-examples.html)
+
 
